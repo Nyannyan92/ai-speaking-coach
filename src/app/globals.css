@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #faf3e7;
+  --color-bg-card: #fdf8f0;
+  --color-primary: #1e4d2b;
+  --color-primary-light: #2d6a3f;
+  --color-primary-muted: #e8f0ea;
+  --color-accent: #b07d3a;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #3d3730;
+  --color-border: #e8dfcc;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@keyframes pulse-record {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.recording-pulse {
+  animation: pulse-record 1.2s ease-in-out infinite;
+}

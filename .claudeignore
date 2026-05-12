@@ -1,0 +1,4 @@
+node_modules
+.next
+data/sessions
+.env*.local

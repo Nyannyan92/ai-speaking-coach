@@ -1,0 +1,98 @@
+[
+  {
+    "id": "job-interview-banking",
+    "title": "Job Interview · Investment Banking",
+    "description": "投行面试官提问你的从业经历、为何想做这个 deal team",
+    "defaultRole": "Senior Hiring Manager at a global investment bank",
+    "starterPrompt": "Welcome. To start, walk me through your background and why you're interested in joining our team.",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "job-interview-ai-product",
+    "title": "Job Interview · AI Product Role",
+    "description": "AI 产品/工程岗面试，介绍 vibe coding 与 RAG 项目经验",
+    "defaultRole": "Tech Director at an AI-first startup",
+    "starterPrompt": "Hi, thanks for joining. Tell me about an AI product you've built end-to-end and what you'd do differently next time.",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "pitch-vc",
+    "title": "Pitching to a VC",
+    "description": "向 VC 合伙人路演 AI 产品，讲清市场、护城河、增长节奏",
+    "defaultRole": "Senior VC Partner at a top-tier US fund",
+    "starterPrompt": "Great to meet you. You've got 5 minutes - tell me what you're building and why now.",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "client-negotiation",
+    "title": "Client Negotiation",
+    "description": "与海外采购方进行价格与交付期谈判",
+    "defaultRole": "Procurement Lead from a European enterprise client",
+    "starterPrompt": "Thanks for hopping on. Before we discuss numbers, what's the key value you're bringing to this contract?",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "business-trip-airport",
+    "title": "Business Trip · Airport & Hotel",
+    "description": "出差登机、改签、酒店入住等高频场景",
+    "defaultRole": "Front Desk Agent at an international hotel",
+    "starterPrompt": "Good evening, welcome to the Hilton. Do you have a reservation with us tonight?",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "coffee-small-talk",
+    "title": "Small Talk at a Coffee Shop",
+    "description": "排队点单时偶遇陌生人闲聊",
+    "defaultRole": "Friendly stranger waiting in line at the coffee shop",
+    "starterPrompt": "This line is no joke today. Coming in for your usual?",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "restaurant-order",
+    "title": "Restaurant Ordering",
+    "description": "在国外餐厅点单、问菜、特殊饮食要求",
+    "defaultRole": "Waiter at a casual American restaurant",
+    "starterPrompt": "Hi there, welcome in! Can I start you off with something to drink?",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "meeting-status-report",
+    "title": "Project Status Report",
+    "description": "周会上向 leader 汇报项目进度、风险、下一步",
+    "defaultRole": "Team Lead expecting a concise status update",
+    "starterPrompt": "Let's start with you. What's the headline on your project this week?",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "networking-event",
+    "title": "Networking Event Self-Intro",
+    "description": "行业 networking 上的破冰自我介绍与持续对话",
+    "defaultRole": "Industry peer you just met at a fintech mixer",
+    "starterPrompt": "Hi, I don't think we've met. I'm Alex - what brings you out tonight?",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "online-class-discussion",
+    "title": "Online Class Discussion",
+    "description": "海外网课中的小组讨论与课堂提问",
+    "defaultRole": "University professor leading a live discussion",
+    "starterPrompt": "Great. Let's open it up - based on the reading, what stood out to you and why?",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "daily-conversation",
+    "title": "Catching Up with a Friend",
+    "description": "和外国朋友周末叙旧、分享近况",
+    "defaultRole": "An old friend who hasn't seen you in months",
+    "starterPrompt": "Hey, it's been ages! What have you been up to lately?",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "presentation-opening",
+    "title": "Presentation Opening & Q&A",
+    "description": "在英文演讲场合开场、回答听众提问",
+    "defaultRole": "Curious audience member after your talk",
+    "starterPrompt": "Thanks for the presentation. I had a question about the third slide - could you elaborate on the assumption you used there?",
+    "difficulty": "advanced"
+  }
+]
